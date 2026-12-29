@@ -31,7 +31,7 @@ build_image:
       - cloud_environments_prod.yml
       - docker-compose-build.yml
       - docker-compose-prod.yml
-      - .gitlab-ci.yml
+      - .gitness-ci.yml
   tags:
     - imagesbuilder
   script:
@@ -61,6 +61,6 @@ build_image:
       - cloud_environments_prod.yml
       - docker-compose-build.yml
       - docker-compose-prod.yml
-      - .gitlab-ci.yml
+      - .gitness-ci.yml
   tags:
     - web
